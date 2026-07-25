@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+*.local
+firebase_service_account.json
+
+# Model files can be large. Store real trained models separately or with Git LFS.
+models/
+*.h5
+*.keras
+*.tflite
+*.onnx
+
+# macOS/editor files
+.DS_Store
+*/.DS_Store
+.idea/
+.vscode/
+
+# Generated outputs
+logs/
+captures/
+reports/generated/
