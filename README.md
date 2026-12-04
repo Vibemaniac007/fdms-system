@@ -1,6 +1,6 @@
 # Face Mask Detection and Sanitisation System
 
-Standalone portfolio reconstruction of my bachelor's project: **Face Mask
+Standalone portfolio reconstruction of our three-person bachelor's team project: **Face Mask
 Detection and Sanitisation System**, completed in 2021 as part of B.Tech.
 Instrumentation and Control Engineering.
 
@@ -115,7 +115,8 @@ This project demonstrates early engineering experience across:
 
 ## Original Report
 
-The original report can be linked from the portfolio site as a PDF artifact.
-Before publishing, confirm that all teammates are comfortable with the report
-being public because the cover page includes names and registration numbers.
+The original team report is linked from my [portfolio](https://anandilliveettilsureshh.netlify.app).
 
+## Licence
+
+[MIT](LICENSE)
